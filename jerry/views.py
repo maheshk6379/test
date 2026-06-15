@@ -3,7 +3,7 @@ from. import forms
 
 def display(request):
     count=request.COOKIES.get('count',0)
-    totcount=int(count)+1
+    totcount=int(count)+1 # test
     request.session['count']=totcount
     print(request.session.get_expiry_date())
     return render(request,'jerry/sign.html',{'count':totcount})
